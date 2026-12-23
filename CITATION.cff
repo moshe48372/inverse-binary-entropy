@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "An explicit one-line approximation to the inverse binary entropy function, with certified error at most 6.5e-8"
+authors:
+  - family-names: Barak
+    given-names: Moshe
+    orcid: "https://orcid.org/0009-0002-5772-2058"
+date-released: 2026-12-23
+license: CC-BY-4.0
+type: dataset
