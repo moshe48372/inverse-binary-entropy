@@ -1,5 +1,7 @@
 # Inverse binary entropy — explicit one-line approximation
 
+**DOI:** 10.5281/zenodo.25581924 - https://zenodo.org/records/25581924
+
 An explicit one-line approximation to the inverse binary entropy function
 h^-1(y), y in [0,1], p in [0, 1/2]: a multiplicative Lambert-W asymptotic
 backbone times a rational correction in sqrt(1-y), seven fitted constants
